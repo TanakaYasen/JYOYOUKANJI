@@ -1,0 +1,3 @@
+dict: ../kanji
+service: 0.0.0.0:3389
+logfile: dict.log

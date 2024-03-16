@@ -1,90 +1,51 @@
 package main
 
 import (
-	"encoding/xml"
 	"fmt"
 	"io"
 	"log"
+	"net/http"
 	"os"
 	"path/filepath"
-	"text/template"
+
+	"github.com/go-yaml/yaml"
 )
 
-type Dictionary struct {
-	Count       int
-	ParsedFiles []*XmlDict
+type ServerConfig struct {
+	SrcDir      string `yaml:"dict"`
+	HttpService string `yaml:"service"`
+	LogFile     string `yaml:"logfile"`
 }
 
-type HtmlKanjiUnit struct {
-	KanjiID string
-}
-type HtmlDictionary struct {
-	Units []*HtmlKanjiUnit
+type DictServer struct {
+	cfg  ServerConfig
+	dict *Dictionary
 }
 
-func (d *Dictionary) ReadFile(path string) {
-	fmt.Println(path)
+func (s *DictServer) Setup() error {
 
-	f, err := os.OpenFile(path, os.O_CREATE|os.O_RDWR|os.O_APPEND, 0644)
+	f, err := os.OpenFile("config.yaml", os.O_CREATE|os.O_RDWR|os.O_APPEND, 0644)
 	if err != nil {
-		log.Fatalln(err)
+		return err
 	}
-
+	defer f.Close()
 	data, err := io.ReadAll(f)
 	if err != nil {
-		log.Fatalln(err)
+		return err
 	}
 
-	var parsedDict XmlDict
-	err = xml.Unmarshal(data, &parsedDict)
-	if err != nil {
-		log.Fatalln(err)
-	}
-
-	d.Count += len(parsedDict.Kanjis)
-
-	d.ParsedFiles = append(d.ParsedFiles, &parsedDict)
-}
-
-func (d *Dictionary) DumpAsHtml(htmlPath string) error {
-	var htmlWhole *HtmlDictionary = new(HtmlDictionary)
-	for _, parsed := range d.ParsedFiles {
-		for _, kanji := range parsed.Kanjis {
-			htmlWhole.Units = append(htmlWhole.Units, &HtmlKanjiUnit{
-				KanjiID: kanji.ID,
-			})
-		}
-	}
-
-	htmlFile, err := os.OpenFile(htmlPath, os.O_CREATE|os.O_RDWR, 0644)
+	err = yaml.Unmarshal(data, &s.cfg)
 	if err != nil {
 		return err
 	}
-	defer htmlFile.Close()
 
-	tmpl, err := template.ParseFiles("templ.html")
-	if err != nil {
-		return err
-	}
-	err = tmpl.Execute(htmlFile, htmlWhole)
-	return err
-}
-
-func (d *Dictionary) ReadKanjiUnit() {
-
-}
-
-func main() {
-
-	var d *Dictionary = new(Dictionary)
-
-	root := "../kanji"
-	err := filepath.Walk(root, func(path string, info os.FileInfo, err error) error {
+	s.dict = new(Dictionary)
+	err = filepath.Walk(s.cfg.SrcDir, func(path string, info os.FileInfo, err error) error {
 		if info.IsDir() {
 			return nil
 		}
 
-		d.ReadFile(path)
+		s.dict.ReadFile(path)
 		return nil
 	})
 
@@ -92,6 +53,24 @@ func main() {
 		log.Fatalln(err)
 	}
 
-	d.DumpAsHtml("./Output.html")
-	fmt.Println("Count", d.Count)
+	return nil
+}
+
+func (s *DictServer) Run() error {
+
+	http.HandleFunc("/", s.handleHttp)
+
+	err := http.ListenAndServe(s.cfg.HttpService, nil)
+	if err != nil {
+		fmt.Println("Error starting server:", err)
+	}
+	return nil
+}
+
+func main() {
+	var myServer = new(DictServer)
+	myServer.Setup()
+
+	fmt.Println("Count", myServer.dict.Count)
+	myServer.Run()
 }
