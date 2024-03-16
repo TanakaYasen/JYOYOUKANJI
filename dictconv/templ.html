@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+        <title>Go Web</title>
+        <style>
+
+            .KanjiUnit {
+                width: 100%;
+                border: 1px darkblue solid;
+            }
+
+
+        </style>
+    </head>
+    <body>
+        {{range .Units}}
+        <div class="KanjiUnit"> {{.KanjiID}} </div>
+        {{end}}
+    </body>
+</html>
