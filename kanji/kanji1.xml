@@ -235,7 +235,7 @@
 			<ex	 word="威力" pron="いりょく" pa="1" pos="N" jlpt="1" eng="power" />
 			<ex	 word="脅威" pron="きょうい" pa="1" pos="N" eng="threat" />
 			<ex	 word="威信" pron="いしん" pa="01" pos="N" />
-			
+
 		</r>
 		<r nfu="威す(おどす)"></r>
 	</kanji>
@@ -280,7 +280,7 @@
 			<ex	 word="異論" pron="いろん" pa="0" pos="N" jlpt="1" cn="不同意见" eng="different opinion" />
 		</r>
 		<r kun="こと" kk="異" pa="1" pos="N" ref="殊"/>
-		<r kun="ことなる" kk="異なる" pa="1" pos="j5" jlpt="3" eng="to differ"/>
+		<r kun="こと`なる" kk="異なる" pa="1" pos="j5" jlpt="3" eng="to differ"/>
 		<r nfu="異しい≒怪しい(あやしい)"></r>
 	</kanji>
 	
@@ -294,7 +294,7 @@
 		<r kun="うつ`る" kk="移る" pa="2" pos="j5"  jlpt="4" cn="移动;变心;感染;时光流逝" ref="遷る" >
 			<ex	 word="移り住む" pron="うつりすむ" pa="4" pos="j5" jlpt="1" cn="海外へ移り住む" />
 		</r>
-		<r kun="うつ`す" kk="移す" pa="2" pos="t5" jlpt="3" cn="开始,着手;.挪移,搬迁"  ref="遷す"/>
+		<r kun="うつ`す" kk="移す" pa="2" pos="t5" jlpt="3" cn="开始,着手;挪移,搬迁"  ref="遷す"/>
 	</kanji>
 	
 	<kanji	id="萎" freq="2444" gr="8">
@@ -337,6 +337,7 @@
 			<ex	 word="意見" pron="いけん" pa="1" pos="N" jlpt="4" eng="opinion" />
 			<ex	 word="意識" pron="いしき" pa="1" pos="N" jlpt="3" eng="consciousness" />
 			<ex	 word="意向" pron="いこう" pa="0" pos="N" jlpt="1" eng="intention" />
+			<ex	 word="意地悪" pron="いじわる" pa="3" pos="N" jlpt="2" eng="malicious" ref="腹黒い"/>
 			<ex	 word="意気地" pron="いくじ" pa="1" pos="N" />
 		</r>
 		<r nfu="こころ・意う(おもう)" />
@@ -351,7 +352,7 @@
 			<ex	 word="違法" pron="いほう" pa="0" pos="N/js" />
 			<ex	 word="違和感" pron="いわかん" pa="0" pos="N" eng="uncomfortable feeling" />
 		</r>
-		<r kun="ちがう" kk="違う" pa="0" pos="j5" jlpt="5" eng="不同差别;/错误;/对不上有出入" ga="に違いない">
+		<r kun="ちが`う" kk="違う" pa="0" pos="j5" jlpt="5" eng="不同差别;/错误;/对不上有出入" ga="に違いない">
 			<ex	 word="間違い" pron="まちがい" pa="3" pos="N" jlpt="3" cn="错误/过失" eng="error;mistake" />
 		</r>
 	</kanji>
@@ -452,7 +453,7 @@
 			<ex	 word="逸脱" pron="いつだつ" pa="0" pos="N" cn="越出;脱离" />
 			<ex	 word="秀逸" pron="しゅういつ" pa="0" pos="NA" />
 		</r>
-		<r kun="そらす" kk="逸らす" pa="2" pos="t5" jlpt="1" cn="得罪人，叉开" />
+		<r kun="そ`らす" kk="逸らす" pa="2" pos="t5" jlpt="1" cn="得罪人，叉开" />
 	</kanji>
 	
 	<kanji	id="茨" freq="2874" gr="8">
@@ -552,9 +553,9 @@
 	<kanji	id="淫" freq="927" gr="8">
 		<r on="イン" >
 			<ex	 word="淫蕩" pron="いんとう" pa="0" pos="NA" />
-			<ex	 word="淫蕩" pron="いんとう" pa="0" pos="NA" />
+			<ex	 word="淫売" pron="いんばい" pa="0" pos="N" eng="prostitute" />
 		</r>
-		<r kun="みだら" kk="淫ら" pa="1" pos="NA" >
+		<r kun="みだ`ら" kk="淫ら" pa="1" pos="NA" >
 		</r>
 	</kanji>
 	
@@ -564,7 +565,7 @@
 			<ex	 word="陰謀" pron="いんぼう" pa="0" pos="N" />
 		</r>
 		<r kun="かげ" kk="陰" pa="1" pos="N" jlpt="3" />
-		<r kun="かげる" kk="陰る" pa="2" pos="N" />
+		<r kun="かげ`る" kk="陰る" pa="2" pos="N" />
 	</kanji>
 	
 	<kanji	id="飲" freq="571" jlpt="4" gr="3">
@@ -572,7 +573,7 @@
 			<ex	 word="飲食" pron="いんしょく" pa="0" pos="N" jlpt="5" />
 			<ex	 word="飲料" pron="いんりょう" pa="3" pos="N" />
 		</r>
-		<r kun="のむ" kk="飲む" pa="1" pos="t5" jlpt="5" />
+		<r kun="の`む" kk="飲む" pa="1" pos="t5" jlpt="5" eng="to drink" />
 	</kanji>
 	
 	<kanji	id="隠" freq="619" jlpt="1" gr="8">
@@ -585,7 +586,7 @@
 	
 	<kanji	id="韻" freq="2208" jlpt="1" gr="8">
 		<r on="イン" >
-			<ex	 word="音韻" pron="おんいん" pa="0" pos="adv" />
+			<ex	 word="音韻" pron="おんいん" pa="0" pos="N" />
 			<ex	 word="韻文" pron="いんぶん" pa="0" pos="adv" />
 			<ex	 word="韻律" pron="いんりつ" pa="0" pos="N" eng="rhythm" />
 		</r>
@@ -612,12 +613,12 @@
 		<r nfu="のき≒軒・いえ"></r>
 	</kanji>
 	
-	<kanji	id="羽" freq="634" jlpt="2" gr="2">
+	<kanji	id="羽" freq="634" jlpt="2" gr="2" >
 		<r on="ウ" >
 			<ex	 word="羽毛" pron="うもう" pa="1" pos="N" eng="feathers" />
 			<ex	 word="羽化" pron="うか" pa="1" pos="N/ts" cn="成虫羽化;羽化登仙" />
 		</r>
-		<r kun="は" kk="羽" pa="0" pos="N" >
+		<r kun="は" kk="羽" pa="0" pos="N" cn="量词(禽鸟/兔)">
 			<ex	 word="羽織" pron="はおり" pa="0" pos="N" />
 			<ex	 word="千羽鶴" pron="せんばづる" pa="4" pos="N" />
 		</r>
@@ -683,7 +684,7 @@
 			<ex	 word="運営" pron="うんえい" pa="0" pos="N/ts" jlpt="1" />
 			<ex	 word="運用" pron="うんよう" pa="0" pos="N/ts" jlpt="1" />
 		</r>
-		<r kun="はこぶ" kk="運ぶ" pa="0" pos="j5" jlpt="4" >
+		<r kun="はこ`ぶ" kk="運ぶ" pa="0" pos="j5" jlpt="4" >
 		</r>
 		<r nfu="運る(めぐる)・さだめ（定）"></r>
 	</kanji>

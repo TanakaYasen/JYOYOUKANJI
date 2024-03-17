@@ -20,7 +20,7 @@
 			<ex	 word="汚濁" pron="おだく" pa="0" pos="N" />
 		</r>
 		<r kun="にご`る" kk="濁る" pa="2" pos="j5" jlpt="2" ph="川の水が濁る" ref="澄む" ></r>
-		<r kun="にごす" kk="濁す" pa="2" pos="t5" ph="お茶を濁す"></r>
+		<r kun="にご`す" kk="濁す" pa="2" pos="t5" ph="お茶を濁す"></r>
 	</kanji>
 	
 	<kanji	id="但" freq="1911" jlpt="1" gr="8">
@@ -44,7 +44,7 @@
 			<ex	 word="脱出" pron="だっしゅつ" pa="0" jlpt="1" pos="N/js" cn="逃脱;逃亡"/>
 			<ex	 word="脱退" pron="だったい" pa="0"  jlpt="1" pos="ts" cn="脱离;退出"/>
 		</r>
-		<r kun="ぬぐ" kk="脱ぐ" pa="1" pos="t5" jlpt="5"></r>
+		<r kun="ぬ`ぐ" kk="脱ぐ" pa="1" pos="t5" jlpt="5"></r>
 	</kanji>
 	
 	<kanji	id="奪" freq="1245" jlpt="1" gr="8">
@@ -52,7 +52,7 @@
 			<ex	 word="奪取" pron="だっしゅ" pa="1" pos="N/ts" eng="usurpation" />
 			<ex	 word="略奪" pron="りゃくだつ" pa="0" jlpt="1" pos="N" eng="looting" />
 		</r>
-		<r kun="うばう" kk="奪う" pa="0" pos="t5" jlpt="3"></r>
+		<r kun="うば`う" kk="奪う" pa="0" pos="t5" jlpt="3"></r>
 	</kanji>
 	
 	<kanji	id="棚" freq="1336" jlpt="1" gr="8">
@@ -127,10 +127,10 @@
 	<kanji	id="探" freq="614" jlpt="3" gr="6">
 		<r on="タン" >
 			<ex	 word="探求" pron="たんきゅう" pa="0" pos="N" />
-			<ex	 word="探偵" pron="" pa="0" pos="N" />
+			<ex	 word="探偵" pron="たんてい" pa="0" pos="N" />
 		</r>
 		<r kun="さぐ`る" kk="探る" pa="0" pos="t5" jlpt="2" cn="(用手)探,摸;刺探,试探;调查">
-			<e ph="ポケットを探る・敵の動きを探る・相手の腹を／意向を探る・事件の原因を探る" />
+			<e ph="ポケットを探る・敵の動きを探る・相手の腹を・意向を探る・事件の原因を探る" />
 		</r>
 		<r kun="さが`す" kk="探す" pa="0" pos="t5" jlpt="4" cn="寻求;寻找;搜寻...下落" >
 			<e ph="職を探す・犯人を探す・落し物を探す" />
@@ -149,7 +149,7 @@
 		<r on="タン" >
 			<ex	 word="短期" pron="たんき" pa="1" pos="N" jlpt="2" />
 			<ex	 word="短気" pron="たんき" pa="1" pos="NA" jlpt="1" cn="急性子" jp="気が短い" />
-			<ex	 word="長短" pron="ちょうたん" pa="1" pos="N" jlpt="2" cn="长处和短处" eng="advantages and disadvantages" />
+			<ex	 word="長短" pron="ちょうたん" pa="1" pos="N" jlpt="2" cn="长处和短处" eng="advantages/disadvantages | strength/weakness" />
 		</r>
 		<r kun="みじか`い" kk="短い" pa="3" jlpt="5" eng="short"></r>
 	</kanji>
@@ -179,7 +179,7 @@
 		<r on="タン" >
 			<ex	 word="破綻" pron="はたん" pa="0" pos="N" />
 		</r>
-		<r kun="ほころびる" kk="綻びる" pa="0" pos="j1" jlpt="1" eng="end">
+		<r kun="ほころ`びる" kk="綻びる" pa="0" pos="j1" jlpt="1" eng="end">
 		</r>
 	</kanji>
 	
@@ -194,7 +194,7 @@
 		<r on="タン" >
 			<ex	 word="鍛造" pron="たんぞう" pa="0" pos="ts" jlpt="0" />
 		</r>
-		<r kun="きたえる" kk="鍛える" pa="3" ph="技を鍛える">	</r>
+		<r kun="きた`える" kk="鍛える" pa="3" ph="技を鍛える">	</r>
 	</kanji>
 	
 	<kanji	id="団" freq="623" jlpt="2" gr="5">
@@ -234,8 +234,8 @@
 				<e ph="あの人には油断をするな・油断は禁物(きんもつ)／大敵" />
 			</ex>
 		</r>
-		<r kun="たつ" kk="断つ" pa="1" pos="t5" jlpt="1" ph="交流を断つ" ref="絶つ"></r>
-		<r kun="ことわる" kk="断る" pa="3" jlpt="3" ph="に断る・を断る"></r>
+		<r kun="た`つ" kk="断つ" pa="1" pos="t5" jlpt="1" ph="交流を断つ" ref="絶つ"></r>
+		<r kun="ことわ`る" kk="断る" pa="3" jlpt="3" ph="に断る・を断る"></r>
 	</kanji>
 	
 	<kanji	id="弾" freq="1006" jlpt="1" gr="8">
@@ -259,10 +259,10 @@
 			<ex	 word="温暖" pron="おんだん" pa="0" jlpt="3" pos="N/NA" />
 			<ex	 word="暖房" pron="だんぼう" pa="0" jlpt="4" pos="N" />
 		</r>
-		<r kun="あたたかな" kk="暖かな" pos="NA" pa="2">	</r>
-		<r kun="あたたかい" kk="暖かい" pos="adj" pa="4" jlpt="5"></r>
-		<r kun="あたたまる" kk="温まる" pos="j5" pa="4">	</r>
-		<r kun="あたためる" kk="温める" pos="t1" pa="4">	</r>
+		<r kun="あたた`かな" kk="暖かな" pos="NA" pa="2">	</r>
+		<r kun="あたた`かい" kk="暖かい" pos="adj" pa="4" jlpt="5"></r>
+		<r kun="あたた`まる" kk="温まる" pos="j5" pa="4">	</r>
+		<r kun="あたた`める" kk="温める" pos="t1" pa="4">	</r>
 	</kanji>
 	
 	<kanji	id="談" freq="463" jlpt="3" gr="3">
@@ -314,7 +314,7 @@
 				<e ph="知能が低い・知能検査" />
 			</ex>
 		</r>
-		<r kun="しる" kk="知る" pa="0" pos="N">
+		<r kun="し`る" kk="知る" pa="0" pos="N">
 			<ex	 word="物知り" pron="ものしり" pa="2" pos="N" cn="百事通" />
 		</r>
 	</kanji>
@@ -417,7 +417,7 @@
 		<r on="チク" >
 			<ex	 word="逐一" pron="ちくいち" pa="0" pos="adv" eng="one by one" />
 		</r>
-		<r kun="おう" kk="逐う・追う" pa="0" pos="t5" jlpt="3"></r>
+		<r kun="お`う" kk="逐う・追う" pa="0" pos="t5" jlpt="3"></r>
 	</kanji>
 	
 	<kanji	id="蓄" freq="1949" jlpt="1" gr="8">
@@ -468,7 +468,7 @@
 			<ex	 word="着手" pron="ちゃくしゅ" pa="1" pos="N/js" />
 		</r>
 		<r on="ジャク" ></r>
-		<r kun="きる" kk="着る" pa="0" pos="t5" jlpt="5">
+		<r kun="き`る" kk="着る" pa="0" pos="t5" jlpt="5">
 			<ex	 word="着物" pron="きもの" pa="0" pos="N" jlpt="4" />
 			<ex	 word="普段着" pron="ふだんぎ" pa="0" pos="N" />
 			<ex	 word="晴着" pron="はれぎ" pa="0" pos="N" />
@@ -476,9 +476,9 @@
 			<ex	 word="下着" pron="したぎ" pa="0" pos="N" />
 			<ex	 word="上着" pron="うわぎ" pa="0" pos="N" />
 		</r>
-		<r kun="きせる" kk="着せる" pa="0" pos="t5" jlpt="2"></r>
-		<r kun="つく" kk="着く" pa="1" pos="t5" jlpt="5"></r>
-		<r kun="つける" kk="着ける" pa="0" pos="t5" jlpt="3"></r>
+		<r kun="き`せる" kk="着せる" pa="0" pos="t5" jlpt="2"></r>
+		<r kun="つ`く" kk="着く" pa="1" pos="t5" jlpt="5"></r>
+		<r kun="つ`ける" kk="着ける" pa="0" pos="t5" jlpt="3"></r>
 	</kanji>
 	
 	<kanji	id="嫡" freq="3106" jlpt="1" gr="8">
@@ -556,7 +556,7 @@
 			<ex	 word="注文" pron="ちゅうもん" pa="1" pos="N/ts" jlpt="3" />
 			<ex	 word="発注" pron="はっちゅう" pa="0" pos="N/ts" />
 		</r>
-		<r kun="そそぐ" kk="注ぐ" pa="0" pos="t5" jlpt="3"></r>
+		<r kun="そそ`ぐ" kk="注ぐ" pa="0" pos="t5" jlpt="3"></r>
 	</kanji>
 	
 	<kanji	id="昼" freq="858" jlpt="4" gr="2">
@@ -597,7 +597,7 @@
 			<ex	 word="鋳鉄" pron="ちゅうてつ" pa="0" pos="N" />
 			<ex	 word="鋳造" pron="ちゅうぞう" pa="0" pos="N" />
 		</r>
-		<r kun="いる" kk="鋳る" pa="1" pos="t1"></r>
+		<r kun="い`る" kk="鋳る" pa="1" pos="t1"></r>
 	</kanji>
 	
 	<kanji	id="駐" freq="2622" jlpt="2" gr="8">
@@ -614,7 +614,7 @@
 			<ex	 word="著名" pron="ちょめい" pa="0" pos="N/NA" jlpt="1"/>
 		</r>
 		<r kun="あらわ`す" kk="著す" pa="3" pos="t5" jlpt="2" cn="著书;写作" />
-		<r kun="いちじるしい" kk="著しい" pa="5" pos="adj" jlpt="1" eng="remarkable"/>
+		<r kun="いちじる`しい" kk="著しい" pa="5" pos="adj" jlpt="1" eng="remarkable"/>
 	</kanji>
 	
 	<kanji	id="貯" freq="2112" jlpt="2" gr="4">
@@ -641,7 +641,7 @@
 		<r on="チョウ" >
 			<ex	 word="弔辞" pron="ちょうじ" pa="0" pos="N" />
 		</r>
-		<r kun="とむらう" kk="弔う" pa="3" pos="t5" cn="吊唁" ph="遺族を弔う"></r>
+		<r kun="とむら`う" kk="弔う" pa="3" pos="t5" cn="吊唁" ph="遺族を弔う"></r>
 	</kanji>
 	
 	<kanji	id="庁" freq="1989" jlpt="2" gr="6">
@@ -650,12 +650,12 @@
 		</r>
 	</kanji>
 	
-	<kanji	id="兆" freq="2448" jlpt="2" gr="4">
+	<kanji	id="兆" freq="2448" jlpt="2" gr="4" eng="portent;trillion;symptoms">
 		<r on="チョウ" >
 			<ex	 word="兆候" pron="ちょうこう" pa="0" pos="N" jlpt="0"/>
 			<ex	 word="前兆" pron="ぜんちょう" pa="0" pos="N" jlpt="0"/>
 		</r>
-		<r kun="きざす" kk="兆す" pa="0" pos="j5" ph="疑心が兆す" ph2="成功の兆しが見える"></r>
+		<r kun="きざ`す" kk="兆す" pa="0" pos="j5" ph="疑心が兆す" ph2="成功の兆しが見える"></r>
 	</kanji>
 	
 	<kanji	id="町" freq="243" jlpt="4" gr="1">
@@ -672,7 +672,7 @@
 			<ex	 word="町長" pron="ちょうちょう" pa="1" pos="N" />
 			<ex	 word="長官" pron="ちょうかん" pa="0" pos="N" jlpt="1"/>
 		</r>
-		<r kun="ながい" kk="長い" pa="2" pos="adj" jlpt="5"></r>
+		<r kun="なが`い" kk="長い" pa="2" pos="adj" jlpt="5"></r>
 	</kanji>
 	
 	<kanji	id="挑" freq="2431" jlpt="1" gr="8">

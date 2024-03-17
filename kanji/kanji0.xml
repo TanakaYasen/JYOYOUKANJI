@@ -121,22 +121,22 @@ lv=10			level					汉检等级 10（小一）~1(大学卒业)
 freq=205		frequence				青空文库中的出现频率排名，越小越常用(frequence rank in AOZORA BUNKO)
 smkj			SeTsuMonKaiJi			説文解字
 ps				postscript				附言
-txt				text						例句
+txt				text					例句
 r				reading					読み方
-on				OnYomi				音読み方
-kun				KunYomi				訓読み方
+on				OnYomi					音読み方
+kun				KunYomi					訓読み方
 ex				example words			例字
 pos				part of speech			词性		N/NA/adj/adv/p/Num/sf/pf		t5/t1/j5/j1/jt1/jt5/jk/	
 cn				simplified Chinese		简体中文义
 tcn				traditional Chinese		傳統中文義
 eng				English					英語の意味
 jp				Japanese				日本語
-pa				pitch accent				重音
-sp				special read				特殊读法, 比训读更训读的，例えば 　流石（さすが）	硫黄（いおう）
+pa				pitch accent			重音
+sp				special read			特殊读法, 比训读更训读的，例えば 　流石（さすが）	硫黄（いおう）
 ph				phrase					短语/搭配词组
 nfu				not frequently used		常用外
-ref				refer to					相关参考	反义词 or 同训异书（同训读不同写法）
-alt="泪"			alternative				可替代字（異体字）
+ref				refer to				相关参考	反义词 or 同训异书（同训读不同写法）
+alt="泪"		alternative				可替代字（異体字）
 *				N.B. / error-prone		注意，易错	<ex word="人参" cn="*萝卜" /> 中日异义 	<ex word="わさび" pa="*1" />易错重音 <ex word="走る" pos="*j5" /> 五段动词
 -->
 
