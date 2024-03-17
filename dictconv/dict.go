@@ -23,6 +23,12 @@ var accentMap = map[string]string{
 	"":  "",
 }
 
+var gradeMap = map[int]string{
+	1: "小一", 2: "小二", 3: "小三",
+	4: "小四", 5: "小五", 6: "小六",
+	7: "中一", 8: "中二", 9: "中三",
+}
+
 var posMap = map[string]string{"N": "名詞", "P": "代詞", "NA": "形容動詞", "adj": "adj", "no": "~の", "adv": "adv",
 	"j5": "自五", "j1": "自一", "t5": "他五", "t1": "他一", "js": "自サ", "ts": "他サ", "jts": "自他サ",
 	"5i": "自五", "1i": "自一", "5t": "他五", "1t": "他一",
@@ -35,7 +41,7 @@ func wrapPron(kana, pa string) string {
 func scriptSpliter(kanji, kana string) string {
 	arr := strings.Split(kana, "`")
 	if len(arr) > 1 {
-		return `<div>` + arr[0] + arr[1] + `</div>`
+		return `<div class="">` + arr[0] + arr[1] + `</div>`
 	}
 	return `<div>` + arr[0] + `</div>`
 }
@@ -71,8 +77,8 @@ type XmlKanji struct {
 	Freq    string    `xml:"freq,attr"`
 	JLPT    string    `xml:"jlpt,attr"`
 	Grade   string    `xml:"gr,attr"`
-	Reads   []XmlRead `xml:"r"`
 	Alter   string    `xml:"alt,attr"`
+	Reads   []XmlRead `xml:"r"`
 }
 
 type XmlRead struct {
@@ -117,6 +123,7 @@ type HtmlWordExample struct {
 type HtmlKanjiUnit struct {
 	KanjiID  string
 	Freq     string
+	JLPT     string
 	Grade    string
 	Readings []HtmlKanjiYomikata
 }
@@ -155,7 +162,8 @@ func (d *Dictionary) DumpAsHtml(tmplFile string, htmlFile io.Writer) error {
 			u := &HtmlKanjiUnit{
 				KanjiID: kanji.ID,
 				Freq:    "-" + kanji.Freq,
-				Grade:   "N" + kanji.JLPT,
+				Grade:   kanji.Grade,
+				JLPT:    "N" + kanji.JLPT,
 			}
 			u.Readings = make([]HtmlKanjiYomikata, len(kanji.Reads))
 			for _, read := range kanji.Reads {

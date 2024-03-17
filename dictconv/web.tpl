@@ -42,6 +42,9 @@
             .Pos {
                 font-size: 10px;
             }
+            .Align {
+                margin-left: auto;
+            }
         </style>
     </head>
     <body>
@@ -54,7 +57,7 @@
             </div>
             {{range .Readings}}
             <div class="KanjiYomi">
-                <p>{{.Yomi}} <ul> {{range .Examples}} <li> {{.Word}} <span class="Pos">{{.POS}}</span> <span class="YomiRendering">({{.Pron}})</span> {{.CnMeaning}} {{.EngMeaning}} </li> {{end}} </ul> </p>
+                <p>{{.Yomi}} <ul> {{range .Examples}} <li> {{.Word}}  <span class="YomiRendering">({{.Pron}})</span> <span class="Pos">{{.POS}}</span> <span class="Align"></span> {{.CnMeaning}} {{.EngMeaning}} </li> {{end}} </ul> </p>
             </div>
             {{end}}
         </div>
